@@ -188,6 +188,9 @@ def preprocess_data(df):
     return data
 ```
 
+## Medium Blog Link
+https://medium.com/@faizanyousaf140/from-data-to-decisions-building-a-loan-approval-predictor-with-machine-learning-streamlit-dcc9f1d0d4a6
+
 ## 📚 Next Steps
 
 1. **Deploy to Cloud**: Use services like Heroku, AWS, or GCP
